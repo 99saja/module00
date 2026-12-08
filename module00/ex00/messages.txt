@@ -1,0 +1,99 @@
+MESSAGE 1
+Tool used:
+    Gemini
+Original prompt:
+    write me an email for my boss
+Result: 
+   Gemini  generated a generic email template with placeholders and no specific information about my situation. It did not understand what I needed to ask my manager.
+Improved prompt: 
+    Role: You are a professional email writer experienced in creating clear, concise, and professional business emails.
+    Context:
+    I am a project manager at Lumio, a 40-person company that makes lamps and light fittings. My manager is Marek. Our headquarters is relocating from Light City to Magrathea in approximately five weeks, and I have decided to move with my partner and our two children, aged 9 and 6. I need to understand how the company will organize the relocation so I can prepare in advance.
+    Goal:
+    Draft a short, professional email to my manager, Marek, asking for information about:
+    The confirmed date and time of the headquarters relocation.
+    What employees need to prepare before moving, including documents, work equipment, and personal belongings.
+    Which relocation expenses the company will cover, including transportation, temporary accommodation, and furniture shipping.
+    
+    Constraints:
+        Keep the email under 150 words.
+        Use a polite, professional, and direct tone.
+        Make the questions clear and specific.
+        Use concise, easy-to-understand language.
+        Avoid unnecessary details or repetition.
+        Do not invent dates, costs, or company policies.
+        Do not include real personal contact details.
+    
+    Format:
+        A clear subject line.
+        A professional greeting.
+        A short body containing the questions.
+        A polite closing.
+    The signature [Your Name].
+Result: 
+    Gemini generated a professional and well structured email addressed to my manager, Marek, explaining that I would be relocating to Magrathea with my family and asking about the confirmed relocation date, employee preparations, and expenses covered by Lumio. The email included three clear questions, a polite introduction and closing, and a professional tone that made it suitable for a real workplace situation.
+What made the difference: 
+    Providing Gemini with my job role, the company's relocation from Light City to Magrathea, my family situation, and the specific information I needed helped it understand the purpose of the email. Adding clear constraints about the length, tone, and questions, together with a required email format, transformed a generic response into a specific, organized, and useful professional email.
+MESSAGE 2
+Tool used:
+    Gemini
+Original prompt:
+    dinner idea
+Result:
+   Gemini suggested several dinner ideas, including salmon, chicken pasta, and beef stir-fry, but did not provide a specific meal adapted to my family's needs. The suggestions did not include clear preparation instructions, quantities, or a budget.
+Improved prompt:
+    Role: You are a professional chef specializing in quick, healthy, and affordable family meals.
+    Context: I am a project manager at Lumio, a 40-person company. I live in Light City with my partner and our two children, aged 9 and 6. We are moving to Magrathea in five weeks, and our home is currently full of moving boxes.
+    Goal: Suggest one healthy, tasty dinner for my family of four.
+    Constraints:
+    - The meal must serve 4 people, including 2 children.
+    - Preparation and cooking time must not exceed 20 minutes.
+    - Use simple, affordable ingredients.
+    - Choose ingredients that are easy to find.
+    - Keep the recipe child-friendly.
+    - Require minimal kitchen equipment.
+    - Avoid complicated cooking steps.
+    Format:
+    - Name of the dish.
+    - List of ingredients with quantities.
+    - Step-by-step preparation instructions.
+    - Total preparation and cooking time.
+    - Estimated total cost.
+    Tone: Friendly, clear and practical.
+Result:
+    Gemini suggested a one-skillet cheesy taco beef and rice bowl for four people, with ingredients, quantities, step-by-step instructions, and an estimated cost. It also considered my family's upcoming move by suggesting a quick recipe with minimal equipment and cleanup.
+What made the difference:
+    Providing information about my family, our upcoming move, the preparation time, budget, and available kitchen equipment helped Gemini generate a practical and personalized dinner suggestion instead of giving general meal ideas.
+
+MESSAGE 3
+Tool used:
+    Gemini
+Original prompt:
+    explain pensions
+Result:
+    Gemini provided a general explanation of pensions, describing them as money people receive after they stop working.
+Improved prompt:
+    Role: You are a friendly teacher who specializes in explaining difficult topics to young children.
+
+    Context: I am a project manager at Lumio, a 40-person company. I live in Light City with my partner and our two children, aged 9 and 6. We are preparing to move to Magrathea in five weeks. My 9-year-old child has asked why their grandmother no longer works but still receives money.
+
+    Goal: Explain what a pension is, what retirement means, and why people receive money after they stop working.
+
+    Constraints:
+    - Use simple language suitable for children aged 6–9.
+    - Explain the ideas in a way that both children can understand.
+    - Use everyday examples, such as saving money in a piggy bank or preparing for the future.
+    - Make the explanation relatable to children's daily lives.
+    - Avoid complicated financial terms and technical details.
+    - Keep the explanation short and interesting.
+
+    Format:
+    - Write 2–3 short paragraphs.
+    - Include a simple example.
+    - Finish with a short sentence summarizing why people receive pensions.
+
+    Tone: Friendly, patient, simple, and encouraging.
+Result:
+   Gemini explained that retirement means stopping work after many years and that a pension is money people receive to help them pay for their needs. It used simple language and familiar examples to help my children understand why their grandmother still receives money even though she no longer works.
+What made the difference:
+    Providing the children's ages, explaining their grandmother's situation, and requesting simple language and familiar examples helped Gemini create an explanation that was more relevant and easier for children to understand.
